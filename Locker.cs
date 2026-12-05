@@ -13,7 +13,7 @@ class LockerForm : Form
 {
     const int CountdownSeconds = 60;
     const int AutoUnlockSeconds = 300; // 5 minutes
-    const string PasswordHash = "2f9e50cf881d84da19d44dafea451c91c97aaab4cc7c5b080faae1491e60413e"; // SHA-256
+    const string PasswordHash = "278cef115eab1601cd5eb7f34059dce6753bfb00a28ac7dfa1ca8632a475d346"; // SHA-256
 
     const string SysKey = @"Software\Microsoft\Windows\CurrentVersion\Policies\System";
     const string ExpKey = @"Software\Microsoft\Windows\CurrentVersion\Policies\Explorer";
