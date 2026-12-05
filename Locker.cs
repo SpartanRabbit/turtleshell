@@ -40,9 +40,9 @@ class LockerForm : Form
         WindowState = FormWindowState.Maximized;
         Bounds = Screen.PrimaryScreen.Bounds;
 
-        title = MakeLabel("Locking this computer", 28, Color.FromArgb(220, 220, 220), FontStyle.Regular);
+        title = MakeLabel("Locking", 28, Color.FromArgb(220, 220, 220), FontStyle.Regular);
         count = MakeLabel("", 22, Color.Orange, FontStyle.Bold);
-        hint = MakeLabel("Type the password and press Enter to cancel", 13, Color.Gray, FontStyle.Regular);
+        hint = MakeLabel("Type the password to cancel", 13, Color.Gray, FontStyle.Regular);
         msg = MakeLabel("Wrong password", 13, Color.Red, FontStyle.Regular);
         msg.Visible = false;
         autoLabel = MakeLabel("", 11, Color.DimGray, FontStyle.Regular);
