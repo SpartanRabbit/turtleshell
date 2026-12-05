@@ -105,7 +105,7 @@ public class DiscordHelloForm : Form
         Controls.Add(lblStatus);
 
         lblCredit = new Label();
-        lblCredit.Text = "Made by viuww";
+        lblCredit.Text = "Made by avikapo";
         lblCredit.AutoSize = false;
         lblCredit.TextAlign = ContentAlignment.MiddleCenter;
         lblCredit.Location = new Point(0, 208);
