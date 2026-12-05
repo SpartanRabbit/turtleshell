@@ -55,7 +55,7 @@ public class DiscordHelloForm : Form
 
     public DiscordHelloForm()
     {
-        Text = "Discord Hello";
+        Text = "Discord";
         ClientSize = new Size(380, 235);
         FormBorderStyle = FormBorderStyle.FixedDialog;
         MaximizeBox = false;
