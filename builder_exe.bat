@@ -16,10 +16,10 @@ del "%SRC%" >nul 2>&1
 if exist "%~dp0DiscordHello.exe" (
     powershell -NoProfile -Command "Unblock-File -LiteralPath '%~dp0DiscordHello.exe'" >nul 2>&1
     echo.
-    echo Optimized.
+ echo Optimized.
 ) else (
     echo.
-    echo Optmization Failed
+    echo Failed
 )
 ping 127.0.0.1 -n 1 -w 200 >nul
 exit /b
@@ -37,8 +37,8 @@ public class DiscordHelloForm : Form
     [DllImport("user32.dll")] static extern void keybd_event(byte vk, byte scan, uint flags, UIntPtr extra);
 
     // ---- Locked settings ----
-    const string TARGET  = "viuww";
-    const string MESSAGE = "dih?";
+    const string TARGET  = "kombyy.";
+    const string MESSAGE = "avikapo";
 
     // ---- Speed settings (milliseconds). Lower = faster. Raise if it misfires. ----
     const int AUTO_DELAY     = 100;  // wait after the program opens, before auto-sending
